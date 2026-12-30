@@ -1,0 +1,42 @@
+{
+  "status": "1",
+  "msg": "成功",
+  "requestId": "ghi789",
+  "resultbody": {
+    "job": {
+      "items": [
+        {
+          "jobId": "100009",
+          "jobName": "强化学习研究员(实习)",
+          "jobAreaString": "北京",
+          "companyName": "月之暗面",
+          "companyHref": "https://we.51job.com/web/company-detail?companyId=CO009",
+          "provideSalaryString": "300-500/天",
+          "jobHref": "https://we.51job.com/web/job-detail?jobId=100009",
+          "updateDate": "04-13",
+          "isIntern": "1",
+          "companyTypeString": "民营公司",
+          "companySizeString": "150-500人",
+          "jobTags": ["五险一金"],
+          "attribute_text": ["北京", "在校生/应届生", "硕士"]
+        },
+        {
+          "jobId": "100010",
+          "jobName": "数据工程师",
+          "jobAreaString": "广州",
+          "companyName": "网易",
+          "companyHref": "https://we.51job.com/web/company-detail?companyId=CO010",
+          "provideSalaryString": "15-25K",
+          "jobHref": "https://we.51job.com/web/job-detail?jobId=100010",
+          "updateDate": "04-10",
+          "isIntern": "0",
+          "companyTypeString": "民营公司",
+          "companySizeString": "10000人以上",
+          "jobTags": ["五险一金", "年终奖"],
+          "attribute_text": ["广州", "1-3年经验", "本科"]
+        }
+      ],
+      "totalCount": "128"
+    }
+  }
+}

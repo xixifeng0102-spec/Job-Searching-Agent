@@ -1,0 +1,64 @@
+{
+  "code": 0,
+  "msg": "success",
+  "data": {
+    "total": 72,
+    "records": [
+      {
+        "jobId": "nc_300001",
+        "jobName": "AI算法工程师（校招）",
+        "city": "北京",
+        "companyName": "字节跳动",
+        "salary": "25k-45k·15薪",
+        "detailUrl": "https://www.nowcoder.com/jobs/detail/nc_300001",
+        "education": "硕士",
+        "updateTime": "2026-04-12",
+        "tags": ["人工智能", "深度学习", "Python", "C++"]
+      },
+      {
+        "jobId": "nc_300002",
+        "jobName": "机器学习平台开发实习生",
+        "city": "上海",
+        "companyName": "蚂蚁集团",
+        "salary": "300-500/天",
+        "detailUrl": "https://www.nowcoder.com/jobs/detail/nc_300002",
+        "education": "硕士",
+        "updateTime": "2026-04-13",
+        "tags": ["MLOps", "Kubernetes", "Python"]
+      },
+      {
+        "jobId": "nc_300003",
+        "jobName": "NLP算法实习生",
+        "city": "深圳",
+        "companyName": "腾讯",
+        "salary": "250-400/天",
+        "detailUrl": "https://www.nowcoder.com/jobs/detail/nc_300003",
+        "education": "硕士",
+        "updateTime": "2026-04-11",
+        "tags": ["NLP", "大模型", "LLM"]
+      },
+      {
+        "jobId": "nc_300004",
+        "jobName": "数据挖掘工程师（校招）",
+        "city": "杭州",
+        "companyName": "阿里巴巴",
+        "salary": "30k-50k·16薪",
+        "detailUrl": "https://www.nowcoder.com/jobs/detail/nc_300004",
+        "education": "硕士",
+        "updateTime": "2026-04-10",
+        "tags": ["数据挖掘", "Spark", "Hive"]
+      },
+      {
+        "jobId": "nc_300005",
+        "jobName": "计算机视觉算法实习生",
+        "city": "北京",
+        "companyName": "商汤科技",
+        "salary": "300-450/天",
+        "detailUrl": "https://www.nowcoder.com/jobs/detail/nc_300005",
+        "education": "硕士",
+        "updateTime": "2026-04-13",
+        "tags": ["CV", "目标检测", "PyTorch"]
+      }
+    ]
+  }
+}

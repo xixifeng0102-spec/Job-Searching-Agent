@@ -1,0 +1,12 @@
+{
+  "Code": 200,
+  "Data": {
+    "PostId": "tx_90001",
+    "RecruitPostName": "AI算法工程师（校招）",
+    "LocationName": "深圳",
+    "Salary": "30k-60k",
+    "BGName": "TEG",
+    "Description": "工作职责：\n1. 参与腾讯TEG AI算法的研发与落地，方向包括NLP、CV、语音等\n2. 负责AI中台能力建设，为公司各业务线提供AI能力支撑\n3. 参与AI模型的训练、优化和部署全流程\n\n任职要求：\n1. 2026年应届硕士/博士，计算机科学、人工智能等相关专业\n2. 扎实的数学基础和算法功底\n3. 熟练掌握Python，有PyTorch/TensorFlow实际项目经验\n4. 了解主流深度学习模型（Transformer、CNN、RNN等）\n5. 有顶会论文（ACL、NeurIPS、CVPR等）或竞赛获奖经验者优先\n6. 有良好的工程实现能力，熟悉Linux开发环境",
+    "Requirement": "硕士及以上学历，计算机相关专业"
+  }
+}

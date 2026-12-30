@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+
+# uv
+uv.lock
+
+# dotenv — NEVER commit secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output artifacts (regenerated each run)
+output/
+
+# Logs
+logs/
+
+# Runtime data
+data/
+
+# SQLite databases
+*.db
+*.db-wal
+*.db-shm
+
+# pytest
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Ruff
+.ruff_cache/
+
+# Ralph loop log
+.ralph.log
+
+# Misc
+*.bak

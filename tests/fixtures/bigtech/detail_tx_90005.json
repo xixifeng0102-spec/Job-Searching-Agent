@@ -1,0 +1,12 @@
+{
+  "Code": 200,
+  "Data": {
+    "PostId": "tx_90005",
+    "RecruitPostName": "混元大模型训练工程师",
+    "LocationName": "深圳",
+    "Salary": "45k-80k",
+    "BGName": "CSIG",
+    "Description": "工作职责：\n1. 参与腾讯混元大模型的预训练和微调工作\n2. 设计和优化分布式训练系统，提升训练效率和稳定性\n3. 探索RLHF、DPO等对齐技术在混元模型上的应用\n4. 参与多模态大模型的研发\n\n任职要求：\n1. 2026年应届硕士/博士\n2. 精通Python和C++，有CUDA开发经验\n3. 有大规模分布式训练经验（Megatron-LM、DeepSpeed等）\n4. 了解LLM预训练和对齐的核心技术\n5. 有模型推理优化经验者（TensorRT、vLLM等）优先",
+    "Requirement": "硕士及以上学历"
+  }
+}

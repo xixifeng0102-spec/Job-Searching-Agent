@@ -1,0 +1,87 @@
+{
+  "status": "1",
+  "msg": "成功",
+  "requestId": "abc123",
+  "resultbody": {
+    "job": {
+      "items": [
+        {
+          "jobId": "100001",
+          "jobName": "AI工程师",
+          "jobAreaString": "上海",
+          "companyName": "字节跳动",
+          "companyHref": "https://we.51job.com/web/company-detail?companyId=CO001",
+          "provideSalaryString": "15-25K",
+          "jobHref": "https://we.51job.com/web/job-detail?jobId=100001",
+          "updateDate": "04-13",
+          "isIntern": "0",
+          "companyTypeString": "民营公司",
+          "companySizeString": "10000人以上",
+          "jobTags": ["五险一金", "年终奖"],
+          "attribute_text": ["上海", "1-3年经验", "本科"]
+        },
+        {
+          "jobId": "100002",
+          "jobName": "机器学习工程师(校招)",
+          "jobAreaString": "北京",
+          "companyName": "百度在线",
+          "companyHref": "https://we.51job.com/web/company-detail?companyId=CO002",
+          "provideSalaryString": "20-35K",
+          "jobHref": "https://we.51job.com/web/job-detail?jobId=100002",
+          "updateDate": "04-12",
+          "isIntern": "0",
+          "companyTypeString": "外资(非欧美)",
+          "companySizeString": "10000人以上",
+          "jobTags": ["五险一金", "补充医疗保险"],
+          "attribute_text": ["北京", "应届生", "硕士"]
+        },
+        {
+          "jobId": "100003",
+          "jobName": "深度学习算法实习生",
+          "jobAreaString": "深圳",
+          "companyName": "腾讯科技",
+          "companyHref": "https://we.51job.com/web/company-detail?companyId=CO003",
+          "provideSalaryString": "200-300/天",
+          "jobHref": "https://we.51job.com/web/job-detail?jobId=100003",
+          "updateDate": "04-13",
+          "isIntern": "1",
+          "companyTypeString": "民营公司",
+          "companySizeString": "10000人以上",
+          "jobTags": ["五险一金"],
+          "attribute_text": ["深圳", "在校生/应届生", "本科"]
+        },
+        {
+          "jobId": "100004",
+          "jobName": "NLP算法工程师",
+          "jobAreaString": "杭州",
+          "companyName": "阿里巴巴",
+          "companyHref": "https://we.51job.com/web/company-detail?companyId=CO004",
+          "provideSalaryString": "25-40K",
+          "jobHref": "https://we.51job.com/web/job-detail?jobId=100004",
+          "updateDate": "04-11",
+          "isIntern": "0",
+          "companyTypeString": "民营公司",
+          "companySizeString": "10000人以上",
+          "jobTags": ["五险一金", "补充公积金"],
+          "attribute_text": ["杭州", "3-5年经验", "硕士"]
+        },
+        {
+          "jobId": "100005",
+          "jobName": "计算机视觉工程师",
+          "jobAreaString": "上海",
+          "companyName": "商汤科技",
+          "companyHref": "https://we.51job.com/web/company-detail?companyId=CO005",
+          "provideSalaryString": "18-30K",
+          "jobHref": "https://we.51job.com/web/job-detail?jobId=100005",
+          "updateDate": "04-13",
+          "isIntern": "0",
+          "companyTypeString": "民营公司",
+          "companySizeString": "1000-5000人",
+          "jobTags": ["五险一金", "定期体检"],
+          "attribute_text": ["上海", "1-3年经验", "硕士"]
+        }
+      ],
+      "totalCount": "128"
+    }
+  }
+}

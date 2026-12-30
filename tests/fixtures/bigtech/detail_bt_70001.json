@@ -1,0 +1,12 @@
+{
+  "code": 0,
+  "data": {
+    "job_id": "bt_70001",
+    "title": "AI算法工程师（校招）",
+    "city": "北京",
+    "salary": "30k-60k",
+    "department": "AI Lab",
+    "description": "职位描述：\n1. 参与字节跳动AI平台核心算法的研发，包括大规模预训练模型、多模态理解与生成等方向\n2. 负责AI算法在抖音、今日头条、飞书等产品中的落地应用\n3. 参与模型训练、推理优化和部署工作\n\n任职要求：\n1. 2026年应届硕士/博士，计算机、人工智能、数学等相关专业\n2. 熟练掌握Python、PyTorch/TensorFlow等深度学习框架\n3. 了解Transformer、BERT、GPT等主流模型架构\n4. 有NLP、CV或多模态方向的研究或项目经验\n5. 有顶会论文发表经验者优先（ACL、EMNLP、NeurIPS、CVPR等）\n6. 良好的算法功底和编程能力，熟悉数据结构与算法",
+    "requirements": "硕士及以上学历，计算机相关专业"
+  }
+}

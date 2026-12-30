@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "code": "200",
+  "data": {
+    "totalCount": 38,
+    "pageNo": 1,
+    "pageSize": 10,
+    "resultList": [
+      {
+        "positionId": "ali_80001",
+        "name": "AI算法工程师-达摩院（校招）",
+        "workLocation": "杭州",
+        "salary": "35k-65k",
+        "departmentName": "达摩院",
+        "detailUrl": "https://talent.alibaba.com/position/ali_80001"
+      },
+      {
+        "positionId": "ali_80002",
+        "name": "数据科学家（实习）",
+        "workLocation": "北京",
+        "salary": "350元/天",
+        "departmentName": "阿里云",
+        "detailUrl": "https://talent.alibaba.com/position/ali_80002"
+      },
+      {
+        "positionId": "ali_80003",
+        "name": "深度学习框架开发工程师",
+        "workLocation": "杭州",
+        "salary": "40k-70k",
+        "departmentName": "阿里云智能",
+        "detailUrl": "https://talent.alibaba.com/position/ali_80003"
+      },
+      {
+        "positionId": "ali_80004",
+        "name": "搜索推荐算法工程师（校招）",
+        "workLocation": "杭州",
+        "salary": "30k-55k",
+        "departmentName": "淘天集团",
+        "detailUrl": "https://talent.alibaba.com/position/ali_80004"
+      },
+      {
+        "positionId": "ali_80005",
+        "name": "通义千问大模型研发",
+        "workLocation": "北京",
+        "salary": "45k-80k",
+        "departmentName": "阿里云智能",
+        "detailUrl": "https://talent.alibaba.com/position/ali_80005"
+      }
+    ]
+  }
+}

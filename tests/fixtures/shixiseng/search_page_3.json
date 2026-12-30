@@ -1,0 +1,31 @@
+{
+  "code": 0,
+  "msg": "success",
+  "data": {
+    "total": 86,
+    "list": [
+      {
+        "id": "sxs_200009",
+        "name": "强化学习实习生",
+        "city": "杭州",
+        "company_name": "蚂蚁集团",
+        "salary": "280-400/天",
+        "url": "https://www.shixiseng.com/intern/sxs_200009",
+        "education": "硕士",
+        "updated_at": "2026-04-12",
+        "tags": ["强化学习", "决策优化"]
+      },
+      {
+        "id": "sxs_200010",
+        "name": "AI平台开发实习",
+        "city": "成都",
+        "company_name": "字节跳动",
+        "salary": "250-350/天",
+        "url": "https://www.shixiseng.com/intern/sxs_200010",
+        "education": "本科",
+        "updated_at": "2026-04-13",
+        "tags": ["MLOps", "Kubernetes", "Python"]
+      }
+    ]
+  }
+}

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Run Report — {{ run_id }}</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f7; color: #1d1d1f; padding: 2rem; }
+        .container { max-width: 960px; margin: 0 auto; }
+        h1 { font-size: 1.8rem; margin-bottom: 0.5rem; }
+        h2 { font-size: 1.3rem; margin: 1.5rem 0 0.75rem; border-bottom: 2px solid #0071e3; padding-bottom: 0.25rem; }
+        .meta { color: #86868b; font-size: 0.9rem; margin-bottom: 1.5rem; }
+
+        /* Summary cards */
+        .summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; margin-bottom: 1.5rem; }
+        .card { background: #fff; border-radius: 12px; padding: 1.25rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+        .card .label { font-size: 0.8rem; color: #86868b; text-transform: uppercase; letter-spacing: 0.05em; }
+        .card .value { font-size: 1.6rem; font-weight: 600; margin-top: 0.25rem; }
+
+        /* Source breakdown */
+        .source-list { list-style: none; }
+        .source-list li { padding: 0.4rem 0; display: flex; justify-content: space-between; border-bottom: 1px solid #e5e5e5; }
+        .source-list li:last-child { border-bottom: none; }
+
+        /* Timeline */
+        .timeline { background: #fff; border-radius: 12px; padding: 1rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); overflow-x: auto; }
+        table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+        th { text-align: left; padding: 0.5rem; border-bottom: 2px solid #e5e5e5; color: #86868b; font-weight: 500; }
+        td { padding: 0.5rem; border-bottom: 1px solid #f0f0f0; }
+        tr.error-row td { color: #ff3b30; }
+
+        /* Errors */
+        .error-card { background: #fff5f5; border-left: 4px solid #ff3b30; border-radius: 8px; padding: 0.75rem 1rem; margin-bottom: 0.5rem; }
+        .error-card .site { font-weight: 600; }
+        .error-card .msg { color: #555; margin-top: 0.25rem; font-size: 0.85rem; }
+
+        /* Keywords */
+        .keyword-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+        .chip { background: #e8f0fe; color: #0071e3; padding: 0.3rem 0.75rem; border-radius: 20px; font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>Run Report</h1>
+    <div class="meta">Run ID: {{ run_id }} &middot; Generated at {{ generated_at }}</div>
+
+    {# ── Summary Cards ── #}
+    <div class="summary">
+        <div class="card">
+            <div class="label">Total Jobs</div>
+            <div class="value">{{ total_jobs }}</div>
+        </div>
+        <div class="card">
+            <div class="label">Duration</div>
+            <div class="value">{{ "%.1f"|format(duration_seconds) }}s</div>
+        </div>
+        <div class="card">
+            <div class="label">Sources</div>
+            <div class="value">{{ by_source|length }}</div>
+        </div>
+        <div class="card">
+            <div class="label">Events</div>
+            <div class="value">{{ events|length }}</div>
+        </div>
+    </div>
+
+    {# ── Source Breakdown ── #}
+    {% if by_source %}
+    <h2>Jobs by Source</h2>
+    <div class="card">
+        <ul class="source-list">
+        {% for source, count in by_source.items() %}
+            <li><span>{{ source }}</span><span>{{ count }}</span></li>
+        {% endfor %}
+        </ul>
+    </div>
+    {% endif %}
+
+    {# ── Keyword Expansion History ── #}
+    {% if keywords %}
+    <h2>Keywords Used</h2>
+    <div class="keyword-chips">
+    {% for kw in keywords %}
+        <span class="chip">{{ kw }}</span>
+    {% endfor %}
+    </div>
+    {% endif %}
+
+    {# ── Tool Timeline ── #}
+    {% if events %}
+    <h2>Tool Timeline</h2>
+    <div class="timeline">
+        <table>
+            <thead>
+                <tr><th>Seq</th><th>Time</th><th>Type</th><th>Tool</th><th>Details</th></tr>
+            </thead>
+            <tbody>
+            {% for ev in events %}
+                <tr{% if ev.type == 'error' %} class="error-row"{% endif %}>
+                    <td>{{ ev.seq }}</td>
+                    <td>{{ ev.timestamp }}</td>
+                    <td>{{ ev.type }}</td>
+                    <td>{{ ev.tool_name or '—' }}</td>
+                    <td>{{ ev.payload_summary }}</td>
+                </tr>
+            {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    {% endif %}
+
+    {# ── Errors by Site ── #}
+    {% if errors %}
+    <h2>Errors ({{ errors|length }})</h2>
+    {% for err in errors %}
+    <div class="error-card">
+        <div class="site">{{ err.site }}</div>
+        <div class="msg">{{ err.message }}</div>
+    </div>
+    {% endfor %}
+    {% endif %}
+</div>
+</body>
+</html>

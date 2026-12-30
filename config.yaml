@@ -1,0 +1,25 @@
+# ⚠️ 本文件可以 commit — 绝对不要在这里写任何 API key / secret
+# 所有密钥请写在 .env 文件中（.env 已在 .gitignore 中排除）
+
+model: "deepseek:deepseek-chat"
+
+limits:
+  max_llm_usd: 2.0
+  max_iterations: 30
+  max_jobs_per_source: 100
+  request_timeout_seconds: 30
+  classified_rate_threshold: 0.10  # empty-state abort if < 10% after round 2
+
+features:
+  render: true  # set false for --no-render mode (httpx only)
+
+observability:
+  langfuse_enabled: false
+  jsonl_log_dir: "logs"
+
+sources:
+  - fiveone_job
+  - shixiseng
+  - nowcoder
+  - lagou
+  - bigtech

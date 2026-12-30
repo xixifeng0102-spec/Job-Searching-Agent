@@ -1,0 +1,42 @@
+{
+  "code": 0,
+  "msg": "success",
+  "data": {
+    "total": 72,
+    "records": [
+      {
+        "jobId": "nc_300006",
+        "jobName": "推荐算法工程师（校招）",
+        "city": "上海",
+        "companyName": "拼多多",
+        "salary": "28k-48k·15薪",
+        "detailUrl": "https://www.nowcoder.com/jobs/detail/nc_300006",
+        "education": "硕士",
+        "updateTime": "2026-04-09",
+        "tags": ["推荐系统", "深度学习"]
+      },
+      {
+        "jobId": "nc_300007",
+        "jobName": "强化学习研究实习生",
+        "city": "北京",
+        "companyName": "百度",
+        "salary": "350-500/天",
+        "detailUrl": "https://www.nowcoder.com/jobs/detail/nc_300007",
+        "education": "博士",
+        "updateTime": "2026-04-12",
+        "tags": ["强化学习", "决策智能", "Python"]
+      },
+      {
+        "jobId": "nc_300008",
+        "jobName": "大模型开发工程师（校招）",
+        "city": "深圳",
+        "companyName": "华为",
+        "salary": "25k-40k·16薪",
+        "detailUrl": "https://www.nowcoder.com/jobs/detail/nc_300008",
+        "education": "硕士",
+        "updateTime": "2026-04-11",
+        "tags": ["LLM", "Transformer", "分布式训练"]
+      }
+    ]
+  }
+}

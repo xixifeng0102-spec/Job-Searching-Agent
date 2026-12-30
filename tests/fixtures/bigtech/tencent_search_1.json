@@ -1,0 +1,50 @@
+{
+  "Code": 200,
+  "Data": {
+    "Count": 42,
+    "PageIndex": 1,
+    "PageSize": 10,
+    "Posts": [
+      {
+        "PostId": "tx_90001",
+        "RecruitPostName": "AI算法工程师（校招）",
+        "LocationName": "深圳",
+        "Salary": "30k-60k",
+        "BGName": "TEG",
+        "PostURL": "https://careers.tencent.com/position/tx_90001"
+      },
+      {
+        "PostId": "tx_90002",
+        "RecruitPostName": "机器学习工程师（实习）",
+        "LocationName": "北京",
+        "Salary": "400元/天",
+        "BGName": "PCG",
+        "PostURL": "https://careers.tencent.com/position/tx_90002"
+      },
+      {
+        "PostId": "tx_90003",
+        "RecruitPostName": "自然语言处理研究员",
+        "LocationName": "深圳",
+        "Salary": "40k-75k",
+        "BGName": "AI Lab",
+        "PostURL": "https://careers.tencent.com/position/tx_90003"
+      },
+      {
+        "PostId": "tx_90004",
+        "RecruitPostName": "推荐算法工程师（校招）",
+        "LocationName": "广州",
+        "Salary": "28k-50k",
+        "BGName": "WXG",
+        "PostURL": "https://careers.tencent.com/position/tx_90004"
+      },
+      {
+        "PostId": "tx_90005",
+        "RecruitPostName": "混元大模型训练工程师",
+        "LocationName": "深圳",
+        "Salary": "45k-80k",
+        "BGName": "CSIG",
+        "PostURL": "https://careers.tencent.com/position/tx_90005"
+      }
+    ]
+  }
+}

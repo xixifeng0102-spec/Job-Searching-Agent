@@ -1,0 +1,42 @@
+{
+  "code": 0,
+  "msg": "success",
+  "data": {
+    "total": 86,
+    "list": [
+      {
+        "id": "sxs_200006",
+        "name": "推荐算法实习生",
+        "city": "上海",
+        "company_name": "哔哩哔哩",
+        "salary": "200-300/天",
+        "url": "https://www.shixiseng.com/intern/sxs_200006",
+        "education": "硕士",
+        "updated_at": "2026-04-12",
+        "tags": ["推荐算法", "深度学习"]
+      },
+      {
+        "id": "sxs_200007",
+        "name": "AIGC算法实习",
+        "city": "北京",
+        "company_name": "智谱AI",
+        "salary": "300-500/天",
+        "url": "https://www.shixiseng.com/intern/sxs_200007",
+        "education": "硕士",
+        "updated_at": "2026-04-13",
+        "tags": ["AIGC", "大模型", "GPT"]
+      },
+      {
+        "id": "sxs_200008",
+        "name": "语音算法实习生",
+        "city": "深圳",
+        "company_name": "科大讯飞",
+        "salary": "220-320/天",
+        "url": "https://www.shixiseng.com/intern/sxs_200008",
+        "education": "本科",
+        "updated_at": "2026-04-11",
+        "tags": ["语音识别", "ASR", "Python"]
+      }
+    ]
+  }
+}

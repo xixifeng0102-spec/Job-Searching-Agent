@@ -1,0 +1,64 @@
+{
+  "code": 0,
+  "msg": "success",
+  "data": {
+    "total": 86,
+    "list": [
+      {
+        "id": "sxs_200001",
+        "name": "AI算法实习生",
+        "city": "北京",
+        "company_name": "美团",
+        "salary": "200-300/天",
+        "url": "https://www.shixiseng.com/intern/sxs_200001",
+        "education": "本科",
+        "updated_at": "2026-04-12",
+        "tags": ["人工智能", "深度学习", "Python"]
+      },
+      {
+        "id": "sxs_200002",
+        "name": "机器学习工程师实习",
+        "city": "上海",
+        "company_name": "拼多多",
+        "salary": "250-400/天",
+        "url": "https://www.shixiseng.com/intern/sxs_200002",
+        "education": "硕士",
+        "updated_at": "2026-04-13",
+        "tags": ["机器学习", "推荐系统"]
+      },
+      {
+        "id": "sxs_200003",
+        "name": "NLP实习生",
+        "city": "深圳",
+        "company_name": "华为技术",
+        "salary": "300-500/天",
+        "url": "https://www.shixiseng.com/intern/sxs_200003",
+        "education": "硕士",
+        "updated_at": "2026-04-11",
+        "tags": ["NLP", "大模型", "Transformer"]
+      },
+      {
+        "id": "sxs_200004",
+        "name": "数据科学实习生",
+        "city": "杭州",
+        "company_name": "网易",
+        "salary": "180-280/天",
+        "url": "https://www.shixiseng.com/intern/sxs_200004",
+        "education": "本科",
+        "updated_at": "2026-04-10",
+        "tags": ["数据分析", "Python", "SQL"]
+      },
+      {
+        "id": "sxs_200005",
+        "name": "计算机视觉实习生",
+        "city": "北京",
+        "company_name": "旷视科技",
+        "salary": "250-350/天",
+        "url": "https://www.shixiseng.com/intern/sxs_200005",
+        "education": "硕士",
+        "updated_at": "2026-04-13",
+        "tags": ["CV", "目标检测", "PyTorch"]
+      }
+    ]
+  }
+}

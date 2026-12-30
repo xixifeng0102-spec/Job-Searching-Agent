@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "data": {
+    "positionId": "ali_80003",
+    "name": "深度学习框架开发工程师",
+    "workLocation": "杭州",
+    "salary": "40k-70k",
+    "departmentName": "阿里云智能",
+    "description": "岗位描述：\n1. 负责阿里云PAI深度学习训练框架的研发与优化\n2. 设计和实现大规模分布式训练系统，支持MoE、Pipeline Parallel等策略\n3. 优化框架性能，包括算子优化、内存管理和通信优化\n4. 支持主流AI框架（PyTorch/TensorFlow）的定制化需求\n\n岗位要求：\n1. 2026年应届硕士/博士\n2. 精通C++和Python，熟悉GPU编程（CUDA/OpenCL）\n3. 了解深度学习框架原理和分布式系统设计\n4. 有分布式训练系统开发经验者优先\n5. 有NCCL/Gloo等通信库使用或开发经验者优先",
+    "requirements": "硕士及以上学历"
+  }
+}

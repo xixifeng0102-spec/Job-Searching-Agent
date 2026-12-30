@@ -1,0 +1,51 @@
+{
+  "code": 0,
+  "message": "success",
+  "data": {
+    "total": 45,
+    "page": 1,
+    "page_size": 10,
+    "job_list": [
+      {
+        "job_id": "bt_70001",
+        "title": "AI算法工程师（校招）",
+        "city": "北京",
+        "salary": "30k-60k",
+        "department": "AI Lab",
+        "detail_url": "https://jobs.bytedance.com/campus/position/bt_70001"
+      },
+      {
+        "job_id": "bt_70002",
+        "title": "机器学习平台工程师",
+        "city": "上海",
+        "salary": "35k-65k",
+        "department": "基础架构",
+        "detail_url": "https://jobs.bytedance.com/campus/position/bt_70002"
+      },
+      {
+        "job_id": "bt_70003",
+        "title": "NLP算法实习生",
+        "city": "北京",
+        "salary": "400元/天",
+        "department": "搜索",
+        "detail_url": "https://jobs.bytedance.com/campus/position/bt_70003"
+      },
+      {
+        "job_id": "bt_70004",
+        "title": "推荐算法工程师（校招）",
+        "city": "深圳",
+        "salary": "30k-55k",
+        "department": "抖音",
+        "detail_url": "https://jobs.bytedance.com/campus/position/bt_70004"
+      },
+      {
+        "job_id": "bt_70005",
+        "title": "大模型训练工程师",
+        "city": "北京",
+        "salary": "40k-70k",
+        "department": "豆包",
+        "detail_url": "https://jobs.bytedance.com/campus/position/bt_70005"
+      }
+    ]
+  }
+}

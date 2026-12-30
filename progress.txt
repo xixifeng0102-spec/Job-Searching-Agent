@@ -1,0 +1,102 @@
+Project: Job Searching Agent (AI Engineer 校招岗位自动采集 Agent)
+Started: 2026-04-13
+Tech Stack: Python 3.11+, uv, PydanticAI, httpx, Crawl4AI, Firecrawl, SQLite (WAL), Langfuse, Rich, Jinja2
+Plan File: ~/.claude/plans/snug-toasting-lollipop.md
+Design (frontend, deferred): ./DESIGN.md (Apple visual design system)
+Deployment: local only (Vercel Serverless incompatible with Playwright)
+
+Entry: uv run python run.py --query "<user query>" [--dry-run] [--no-render]
+
+Total tasks: 26 (original 24 + Task 6.5 guardrails + Task 23.5 real-LLM eval gate)
+
+Panel Review Amendments (2026-04-13, Round 1 + Round 2 + Round 3):
+  Round 1:
+  - core.run_search is async generator yielding RunEvent (unifies CLI + future FastAPI)
+  - EventBus pub/sub in observability.py with 4 default sinks (Jsonl/Rich/SQLite/Langfuse)
+  - RunEvent + DoneEventPayload contracts defined day 1 in models.py
+  - SQLite tables all include run_id column + WAL mode + run_status column
+  - Task 6.5 guardrails inserted (budget cap + empty-state abort + dry-run)
+  - All 25 tasks retained, no MVP/Stretch split
+  Round 2:
+  - Two-layer streaming: Agent.run_stream() internal; run_search yields semantic RunEvent only
+  - EventBus.subscribe_as_queue() bridges tools → run_search
+  - SQLiteSink lazy init avoids Task 4 ↔ Task 5 circular dep
+  - LangfuseSink fallback to no-op when env missing (Langfuse optional)
+  - Local token counter via src/agent/pricing.py (not Langfuse async cost)
+  - Unit tests use PydanticAI TestModel mock; real LLM eval in tests/eval/ (pytest -m eval)
+  - Task 18 defaults to --fixtures mode; --live is manual-only
+  - run_id generated in run.py, passed as param to run_search
+  - config.yaml never contains secrets; .env in .gitignore
+  Round 3 (Ralph runnability):
+  - Task 18 default mode = --fixtures --mock-llm (fully offline, <10s, $0)
+  - Each adapter task (9, 19-22) must produce tests/fixtures/<site>/* as part of verify
+  - CLI flags --fixtures / --mock-llm inject via Config.runtime.{fixtures_dir, mock_llm}
+  - Task 8 BaseAdapter receives config and routes fetch() to fixtures file when set
+  - EventBus seq uses itertools.count() for concurrent-safe monotonic ordering
+  - Task 23.5 new: real-LLM eval gate (pytest -m eval) before delivery
+
+=============================================================
+Phase 1: Scaffold & Infrastructure
+=============================================================
+[x] Task 1: Init uv project + pyproject.toml + dirs + .env.example + .gitignore
+[x] Task 2: src/models.py — Pydantic models (JobStub, JobDetail, ClassifiedJob, SkillPortrait, RunReport, RunEvent, DoneEventPayload)
+[x] Task 3: src/config.py — config.yaml loader + build_model() factory + limits/features/observability/runtime sections
+[x] Task 4: src/observability.py — EventBus (itertools.count seq) + subscribe_as_queue() + 4 sinks (SQLiteSink lazy init, LangfuseSink optional)
+[x] Task 5: src/storage.py — SQLite WAL + run_id + run_status columns + orphan recovery + dedupe + JSON/CSV export
+
+=============================================================
+Phase 2: Crawling & Politeness
+=============================================================
+[x] Task 6: src/crawlers/politeness.py — semaphore + per-domain delay + UA pool
+[x] Task 6.5: src/agent/guardrails.py + src/agent/pricing.py — local token counter, budget cap, empty-state abort, dry-run
+[x] Task 7: src/crawlers/stack.py — httpx → Crawl4AI → Firecrawl 3-tier fallback (supports --no-render)
+[x] Task 8: src/adapters/base.py — SiteAdapter Protocol + BaseAdapter(config) + fetch() with fixtures routing
+
+=============================================================
+Phase 3: First Adapter (End-to-End Validation)
+=============================================================
+[x] Task 9: src/adapters/fiveone_job.py — 51job adapter + capture tests/fixtures/fiveone_job/ (3+ lists, 5+ details)
+
+=============================================================
+Phase 4: Sub-agents
+=============================================================
+[x] Task 10: src/agent/classifier.py — is_ai_engineer + tech_tags + SkillPortrait (unit: TestModel; eval: tests/eval/)
+[x] Task 11: src/agent/query_expander.py — user query → keyword pool (unit: TestModel; eval: tests/eval/)
+[x] Task 12: src/agent/self_review.py — final quality audit (unit: TestModel)
+
+=============================================================
+Phase 5: Orchestrator
+=============================================================
+[x] Task 13: src/agent/tools.py — 6 tools unified try/except + EventBus emit tool_call_* events
+[x] Task 14: src/agent/orchestrator.py — Agent.run() with tools + guardrails token accounting + MAX_ITERATIONS + budget/early-abort
+[x] Task 15: src/core.py — run_search(query, config, run_id) async generator via subscribe_as_queue()
+
+=============================================================
+Phase 6: Reporting & CLI
+=============================================================
+[x] Task 16: src/report_template.html + render_report(run_id) — Jinja2 HTML report (filter by run_id)
+[x] Task 17: run.py — CLI: --query, --dry-run, --no-render, --fixtures, --mock-llm, run_id gen, failure Rich panel, open report
+
+=============================================================
+Phase 7: End-to-End Smoke
+=============================================================
+[x] Task 18: E2E smoke (default --fixtures --mock-llm; --fixtures is pre-commit; --live is pre-delivery)
+
+=============================================================
+Phase 8: Remaining Adapters
+=============================================================
+[x] Task 19: src/adapters/shixiseng.py + capture tests/fixtures/shixiseng/ (≥8 files)
+[x] Task 20: src/adapters/nowcoder.py + capture tests/fixtures/nowcoder/ (≥8 files)
+[x] Task 21: src/adapters/lagou.py (Crawl4AI) + capture tests/fixtures/lagou/ (≥8 files)
+
+=============================================================
+Phase 9: Bonus (multi-source strategy)
+=============================================================
+[x] Task 22: src/adapters/bigtech.py — 字节/阿里/腾讯 careers API + capture tests/fixtures/bigtech/
+
+=============================================================
+Phase 10: Delivery
+=============================================================
+[x] Task 23: README.md — architecture, crawl4ai-setup warning, run modes, .env policy, FAQ, fixtures refresh
+[x] Task 23.5: Real-LLM eval gate — pytest -m eval must be green before delivery (classifier ≥80%, etc)
+[x] Task 24: Multi-provider smoke — switch to openai:gpt-4o-mini, re-run with --live

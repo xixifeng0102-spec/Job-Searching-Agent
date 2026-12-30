@@ -1,0 +1,12 @@
+{
+  "Code": 200,
+  "Data": {
+    "PostId": "tx_90003",
+    "RecruitPostName": "自然语言处理研究员",
+    "LocationName": "深圳",
+    "Salary": "40k-75k",
+    "BGName": "AI Lab",
+    "Description": "工作职责：\n1. 从事自然语言处理前沿研究，包括大语言模型、对话系统、文本生成等\n2. 将研究成果转化为可落地的技术方案，支撑微信、QQ等产品\n3. 发表高质量学术论文，参与国际顶会交流\n\n任职要求：\n1. 2026年应届博士，NLP/CL方向\n2. 有3篇以上NLP顶会论文（ACL、EMNLP、NAACL、COLING等）\n3. 深入了解预训练语言模型、Prompt Learning、RLHF等技术\n4. 精通Python、PyTorch\n5. 优秀的英文读写能力",
+    "Requirement": "博士学历，NLP方向"
+  }
+}
